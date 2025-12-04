@@ -4,4 +4,6 @@
     <color name="buttoncolor">#AA30A9</color>
     <color name="textcolor">#838383</color>
     <color name="buttontextcolor">#FFFFFF</color>
+    <color name="tablebackground">#FDF7E0</color>
+    <color name="tabletexcolor">#000000</color>
 </resources>
