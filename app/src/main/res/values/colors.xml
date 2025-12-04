@@ -6,4 +6,6 @@
     <color name="buttontextcolor">#FFFFFF</color>
     <color name="tablebackground">#FDF7E0</color>
     <color name="tabletexcolor">#000000</color>
+    <color name="habibicolor">#FF0001</color>
+    <color name="yellow">#FBFF22</color>
 </resources>

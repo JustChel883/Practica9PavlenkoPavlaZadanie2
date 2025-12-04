@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:id="@+id/topLayout"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:orientation="horizontal"
+        tools:ignore="UselessParent">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_marginTop="50dp"
+            android:layout_weight="1"
+            android:contentDescription="@string/todow"
+            android:importantForAccessibility="no"
+            android:text="@string/habibi"
+            android:textAlignment="center"
+            android:textColor="@color/habibicolor"
+            android:textSize="60px"
+            android:textStyle="bold"
+            tools:ignore="PxUsage,VisualLintBounds" />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/imageLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="454px"
+        android:layout_below="@id/topLayout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="52px"
+        android:importantForAccessibility="no"
+        android:orientation="horizontal"
+        tools:ignore="PxUsage,RtlHardcoded">
+
+        <ImageView
+            android:id="@+id/imageView15"
+            android:layout_width="895dp"
+            android:layout_height="454px"
+            android:layout_weight="1"
+            android:src="@drawable/image_3"
+            tools:ignore="ContentDescription,InefficientWeight" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/textContainer"
+        android:layout_width="566dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imageLayout"
+        android:layout_marginTop="31dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp">
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+
+            <TextView
+                android:id="@+id/yellowText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/karaoka"
+                android:textColor="@color/yellow"
+                android:textSize="60px"
+                android:textStyle="bold"
+                tools:ignore="PxUsage" />
+
+
+            <TextView
+                android:id="@+id/whiteText1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/op"
+                android:textColor="@color/buttontextcolor"
+                android:textSize="60px"
+                android:textStyle="bold"
+                tools:ignore="PxUsage" />
+
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/whiteText2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/toptop"
+            android:textColor="@color/buttontextcolor"
+            android:textSize="60px"
+            android:textStyle="bold"
+            tools:ignore="PxUsage,VisualLintBounds" />
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="300dp"
+        android:layout_height="106dp"
+        android:layout_alignBottom="@id/textContainer"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="3dp"
+        android:layout_marginBottom="-71dp"
+        android:src="@drawable/logo"
+        tools:ignore="ContentDescription,VisualLintBounds" />
+
+</RelativeLayout>
