@@ -26,7 +26,7 @@
             android:textColor="@color/buttontextcolor"
             android:textSize="60px"
             android:textStyle="bold"
-            tools:ignore="PxUsage" />
+            tools:ignore="PxUsage,VisualLintBounds" />
 
         <ImageView
             android:id="@+id/imageView"
@@ -34,7 +34,7 @@
             android:layout_height="106dp"
             android:layout_weight="1"
             android:src="@drawable/logo"
-            tools:ignore="ContentDescription" />
+            tools:ignore="ContentDescription,VisualLintBounds" />
     </LinearLayout>
 
     <LinearLayout
