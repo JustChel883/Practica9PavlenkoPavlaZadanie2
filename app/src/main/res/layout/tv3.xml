@@ -37,453 +37,461 @@
             tools:ignore="ContentDescription,VisualLintBounds" />
     </LinearLayout>
 
-    <TableLayout
-        android:layout_width="865dp"
-        android:layout_height="match_parent"
-        android:layout_marginStart="50dp"
-        android:background="@drawable/rounded_table"
-        tools:ignore="VisualLintBounds">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="vertical"
+        android:fillViewport="true">
 
-        <TableRow
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_marginTop="9dp"
-            android:background="@color/buttontextcolor"
-            android:importantForAccessibility="no"
-            tools:ignore="UselessParent">
+        <TableLayout
+            android:layout_width="865dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="50dp"
+            android:background="@drawable/rounded_table"
+            tools:ignore="VisualLintBounds">
 
-            <ImageView
-                android:id="@+id/imageView6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="15dp"
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_marginTop="9dp"
-                android:layout_marginBottom="9dp"
-                android:src="@drawable/man1"
-                tools:ignore="ContentDescription" />
+                android:background="@color/buttontextcolor"
+                android:importantForAccessibility="no"
+                tools:ignore="UselessParent">
 
-            <TextView
-                android:id="@+id/textView2"
-                android:layout_width="138dp"
-                android:layout_height="44dp"
-                android:layout_marginStart="55dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/crash"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="PxUsage" />
+                <ImageView
+                    android:id="@+id/imageView6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="9dp"
+                    android:src="@drawable/man1"
+                    tools:ignore="ContentDescription" />
 
-            <TextView
-                android:id="@+id/textView3"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/niletto"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="PxUsage,VisualLintBounds" />
+                <TextView
+                    android:id="@+id/textView2"
+                    android:layout_width="138dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="55dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/crash"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage" />
 
-            <TextView
-                android:id="@+id/textView4"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/time1"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="PxUsage,TextSizeCheck,VisualLintBounds" />
-        </TableRow>
+                <TextView
+                    android:id="@+id/textView3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/niletto"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-        <TableRow
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_marginTop="9dp"
-            android:background="@color/buttontextcolor"
-            android:importantForAccessibility="no"
-            tools:ignore="UselessParent">
+                <TextView
+                    android:id="@+id/textView4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/time1"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,TextSizeCheck,VisualLintBounds" />
+            </TableRow>
 
-            <ImageView
-                android:id="@+id/imageView6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="15dp"
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_marginTop="9dp"
-                android:layout_marginBottom="9dp"
-                android:src="@drawable/rectangle_6"
-                tools:ignore="ContentDescription,DuplicateIds" />
+                android:background="@color/buttontextcolor"
+                android:importantForAccessibility="no"
+                tools:ignore="UselessParent">
 
-            <TextView
-                android:id="@+id/textView2"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="55dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="Ягода малинка"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="20sp"
-                tools:ignore="DuplicateIds,HardcodedText,PxUsage" />
+                <ImageView
+                    android:id="@+id/imageView7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="9dp"
+                    android:src="@drawable/rectangle_6"
+                    tools:ignore="ContentDescription" />
 
-            <TextView
-                android:id="@+id/textView3"
-                android:layout_width="229dp"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/habib"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <TextView
+                    android:id="@+id/textView5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="55dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="Ягода малинка"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="20sp"
+                    tools:ignore="HardcodedText,PxUsage" />
 
-            <TextView
-                android:id="@+id/textView4"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/_03_51"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,TextSizeCheck,VisualLintBounds" />
-        </TableRow>
+                <TextView
+                    android:id="@+id/textView6"
+                    android:layout_width="229dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/habib"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-        <TableRow
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_marginTop="9dp"
-            android:background="@color/buttontextcolor"
-            android:importantForAccessibility="no"
-            tools:ignore="UselessParent">
+                <TextView
+                    android:id="@+id/textView7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/_03_51"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,TextSizeCheck,VisualLintBounds" />
+            </TableRow>
 
-            <ImageView
-                android:id="@+id/imageView6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="15dp"
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_marginTop="9dp"
-                android:layout_marginBottom="9dp"
-                android:src="@drawable/rectangle_7"
-                tools:ignore="ContentDescription,DuplicateIds" />
+                android:background="@color/buttontextcolor"
+                android:importantForAccessibility="no"
+                tools:ignore="UselessParent">
 
-            <TextView
-                android:id="@+id/textView2"
-                android:layout_width="138dp"
-                android:layout_height="62dp"
-                android:layout_marginStart="55dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/chat"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage" />
+                <ImageView
+                    android:id="@+id/imageView8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="9dp"
+                    android:src="@drawable/rectangle_7"
+                    tools:ignore="ContentDescription" />
 
-            <TextView
-                android:id="@+id/textView3"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/klava"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <TextView
+                    android:id="@+id/textView8"
+                    android:layout_width="138dp"
+                    android:layout_height="62dp"
+                    android:layout_marginStart="55dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/chat"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage" />
 
-            <TextView
-                android:id="@+id/textView4"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/_03_23"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,TextSizeCheck,VisualLintBounds" />
-        </TableRow>
+                <TextView
+                    android:id="@+id/textView9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/klava"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-        <TableRow
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_marginTop="9dp"
-            android:background="@color/buttontextcolor"
-            android:importantForAccessibility="no"
-            tools:ignore="UselessParent">
+                <TextView
+                    android:id="@+id/textView10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/_03_23"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,TextSizeCheck,VisualLintBounds" />
+            </TableRow>
 
-            <ImageView
-                android:id="@+id/imageView6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="15dp"
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_marginTop="9dp"
-                android:layout_marginBottom="9dp"
-                android:src="@drawable/rectangle_8"
-                tools:ignore="ContentDescription,DuplicateIds" />
+                android:background="@color/buttontextcolor"
+                android:importantForAccessibility="no"
+                tools:ignore="UselessParent">
 
-            <TextView
-                android:id="@+id/textView2"
-                android:layout_width="138dp"
-                android:layout_height="44dp"
-                android:layout_marginStart="55dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/pikcahy"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage" />
+                <ImageView
+                    android:id="@+id/imageView9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="9dp"
+                    android:src="@drawable/rectangle_8"
+                    tools:ignore="ContentDescription" />
 
-            <TextView
-                android:id="@+id/textView3"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/egor"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <TextView
+                    android:id="@+id/textView11"
+                    android:layout_width="138dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="55dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/pikcahy"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage" />
 
-            <TextView
-                android:id="@+id/textView4"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/_03_46"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,TextSizeCheck,VisualLintBounds" />
-        </TableRow>
+                <TextView
+                    android:id="@+id/textView12"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/egor"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-        <TableRow
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_marginTop="9dp"
-            android:background="@color/buttontextcolor"
-            android:importantForAccessibility="no"
-            tools:ignore="UselessParent">
+                <TextView
+                    android:id="@+id/textView13"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/_03_46"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,TextSizeCheck,VisualLintBounds" />
+            </TableRow>
 
-            <ImageView
-                android:id="@+id/imageView6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="15dp"
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_marginTop="9dp"
-                android:layout_marginBottom="9dp"
-                android:src="@drawable/rectangle_9"
-                tools:ignore="ContentDescription,DuplicateIds" />
+                android:background="@color/buttontextcolor"
+                android:importantForAccessibility="no"
+                tools:ignore="UselessParent">
 
-            <TextView
-                android:id="@+id/textView2"
-                android:layout_width="138dp"
-                android:layout_height="44dp"
-                android:layout_marginStart="55dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/young"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <ImageView
+                    android:id="@+id/imageView10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="9dp"
+                    android:src="@drawable/rectangle_9"
+                    tools:ignore="ContentDescription" />
 
-            <TextView
-                android:id="@+id/textView3"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/dabro"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <TextView
+                    android:id="@+id/textView14"
+                    android:layout_width="138dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="55dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/young"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-            <TextView
-                android:id="@+id/textView4"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/_03_57"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,TextSizeCheck,VisualLintBounds" />
-        </TableRow>
+                <TextView
+                    android:id="@+id/textView15"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/dabro"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-        <TableRow
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_marginTop="9dp"
-            android:background="@color/buttontextcolor"
-            android:importantForAccessibility="no"
-            tools:ignore="UselessParent,VisualLintBounds">
+                <TextView
+                    android:id="@+id/textView16"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/_03_57"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,TextSizeCheck,VisualLintBounds" />
+            </TableRow>
 
-            <ImageView
-                android:id="@+id/imageView6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="15dp"
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_marginTop="9dp"
-                android:layout_marginBottom="9dp"
-                android:src="@drawable/rectangle_16"
-                tools:ignore="ContentDescription,DuplicateIds,ImageContrastCheck,VisualLintBounds" />
+                android:background="@color/buttontextcolor"
+                android:importantForAccessibility="no"
+                tools:ignore="UselessParent,VisualLintBounds">
 
-            <TextView
-                android:id="@+id/textView2"
-                android:layout_width="138dp"
-                android:layout_height="44dp"
-                android:layout_marginStart="55dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/sorrow"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <ImageView
+                    android:id="@+id/imageView11"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="9dp"
+                    android:src="@drawable/rectangle_16"
+                    tools:ignore="ContentDescription,ImageContrastCheck,VisualLintBounds" />
 
-            <TextView
-                android:id="@+id/textView3"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/habib"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <TextView
+                    android:id="@+id/textView17"
+                    android:layout_width="138dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="55dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/sorrow"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-            <TextView
-                android:id="@+id/textView4"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/_03_12"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,TextSizeCheck,VisualLintBounds" />
-        </TableRow>
+                <TextView
+                    android:id="@+id/textView18"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/habib"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-        <TableRow
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_marginTop="9dp"
-            android:background="@color/buttontextcolor"
-            android:importantForAccessibility="no"
-            tools:ignore="UselessParent,VisualLintBounds">
+                <TextView
+                    android:id="@+id/textView19"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/_03_12"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,TextSizeCheck,VisualLintBounds" />
+            </TableRow>
 
-            <ImageView
-                android:id="@+id/imageView6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="15dp"
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_marginTop="9dp"
-                android:layout_marginBottom="9dp"
-                android:src="@drawable/rectangle_18"
-                tools:ignore="ContentDescription,DuplicateIds,VisualLintBounds" />
+                android:background="@color/buttontextcolor"
+                android:importantForAccessibility="no"
+                tools:ignore="UselessParent,VisualLintBounds">
 
-            <TextView
-                android:id="@+id/textView2"
-                android:layout_width="150dp"
-                android:layout_height="59dp"
-                android:layout_marginStart="55dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/lada"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <ImageView
+                    android:id="@+id/imageView12"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="9dp"
+                    android:src="@drawable/rectangle_18"
+                    tools:ignore="ContentDescription,VisualLintBounds" />
 
-            <TextView
-                android:id="@+id/textView3"
-                android:layout_width="wrap_content"
-                android:layout_height="64dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/gayazovs_brothers"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <TextView
+                    android:id="@+id/textView20"
+                    android:layout_width="150dp"
+                    android:layout_height="59dp"
+                    android:layout_marginStart="55dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/lada"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-            <TextView
-                android:id="@+id/textView4"
-                android:layout_width="48dp"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/_03_35"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,TextSizeCheck,VisualLintBounds" />
-        </TableRow>
+                <TextView
+                    android:id="@+id/textView21"
+                    android:layout_width="wrap_content"
+                    android:layout_height="64dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/gayazovs_brothers"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-        <TableRow
-            android:layout_width="838dp"
-            android:layout_height="match_parent"
-            android:layout_marginTop="9dp"
-            android:background="@color/buttontextcolor"
-            android:importantForAccessibility="no"
-            tools:ignore="UselessParent,VisualLintBounds">
+                <TextView
+                    android:id="@+id/textView22"
+                    android:layout_width="48dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/_03_35"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,TextSizeCheck,VisualLintBounds" />
+            </TableRow>
 
-            <ImageView
-                android:id="@+id/imageView6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="15dp"
+            <TableRow
+                android:layout_width="838dp"
+                android:layout_height="match_parent"
                 android:layout_marginTop="9dp"
-                android:layout_marginBottom="9dp"
-                android:src="@drawable/rectangle_20"
-                tools:ignore="ContentDescription,DuplicateIds,ImageContrastCheck,VisualLintBounds" />
+                android:background="@color/buttontextcolor"
+                android:importantForAccessibility="no"
+                tools:ignore="UselessParent,VisualLintBounds">
 
-            <TextView
-                android:id="@+id/textView2"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="55dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="Любимка"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="20sp"
-                tools:ignore="DuplicateIds,HardcodedText,PxUsage,VisualLintBounds" />
+                <ImageView
+                    android:id="@+id/imageView13"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="9dp"
+                    android:src="@drawable/rectangle_20"
+                    tools:ignore="ContentDescription,ImageContrastCheck,VisualLintBounds" />
 
-            <TextView
-                android:id="@+id/textView3"
-                android:layout_width="229dp"
-                android:layout_height="44dp"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/niletto"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,VisualLintBounds" />
+                <TextView
+                    android:id="@+id/textView23"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="55dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="Любимка"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="20sp"
+                    tools:ignore="HardcodedText,PxUsage,VisualLintBounds" />
 
-            <TextView
-                android:id="@+id/textView4"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="100dp"
-                android:layout_marginTop="37dp"
-                android:layout_marginBottom="37dp"
-                android:text="@string/_03_47"
-                android:textColor="@color/tabletexcolor"
-                android:textSize="50px"
-                tools:ignore="DuplicateIds,PxUsage,TextSizeCheck,VisualLintBounds" />
-        </TableRow>
+                <TextView
+                    android:id="@+id/textView24"
+                    android:layout_width="229dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/niletto"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,VisualLintBounds" />
 
-    </TableLayout>
+                <TextView
+                    android:id="@+id/textView25"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_marginTop="37dp"
+                    android:layout_marginBottom="37dp"
+                    android:text="@string/_03_47"
+                    android:textColor="@color/tabletexcolor"
+                    android:textSize="50px"
+                    tools:ignore="PxUsage,TextSizeCheck,VisualLintBounds" />
+            </TableRow>
+
+        </TableLayout>
+    </ScrollView>
 
 </LinearLayout>
