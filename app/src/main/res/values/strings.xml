@@ -3,5 +3,9 @@
     <string name="login">login</string>
     <string name="password">password</string>
     <string name="signin">sign in</string>
-    <string name="karaokeimage">TODO</string>
+    <string name="karaokeimage">karaoka</string>
+    <string name="album">Альбомы</string>
+    <string name="todo">TODO</string>
+    <string name="todow">TODO</string>
+    <string name="todow3">TODO</string>
 </resources>
